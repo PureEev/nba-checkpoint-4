@@ -1,0 +1,11 @@
+data/raw/*
+data/processed/*
+__pycache__/
+.venv/
+!data/processed/.gitkeep
+
+.env
+*.db
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

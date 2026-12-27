@@ -1,0 +1,11 @@
+**
+!requirements.txt
+!src/
+!src/**
+!migrations/
+!migrations/**
+!alembic.ini
+!data/
+!data/processed/
+!data/processed/nba_baseline.joblib
+**/__pycache__/
